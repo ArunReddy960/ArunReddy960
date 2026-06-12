@@ -17,7 +17,7 @@
 
 ## 👨‍💻 About Me
 
-Full Stack Software Engineer with **Arounf 5 years** of experience in **healthcare** and **financial services** domains. I architect and ship production-grade microservices, real-time analytics platforms, and cloud-native systems that handle millions of transactions daily.
+Full Stack Software Engineer with **Around 5 years** of experience in **healthcare** and **financial services** domains. I architect and ship production-grade microservices, real-time analytics platforms, and cloud-native systems that handle millions of transactions daily.
 
 Currently at **Cigna Healthcare**, building HIPAA-compliant claims processing systems on Azure Kubernetes Service — processing 15,000+ daily claims with 99.9% uptime.
 
